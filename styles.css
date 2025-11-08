@@ -16,10 +16,37 @@ a{
     text-decoration: none;
 }
 
-#lista-receitas{
-    margin: 10px;
+.lista-receitas{
+    display: flex;
+    align-items:center;
+    justify-content: center;
     color: black;
 }
+
+.lista-receitas div{
+    /* border: solid red; */
+    padding: 20px;
+    width: 250px;  
+    margin: 20px;  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.lista-receitas div img{
+
+    height: 150px;
+    width: 200px;
+
+}
+
+.lista-receitas div a{
+
+
+
+}
+
+
 
 img{
   
