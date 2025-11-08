@@ -1,0 +1,46 @@
+*{
+    background-color: rgb(238, 238, 238);
+    margin: 0;
+}
+
+h1{
+    color: white;
+    background-color: #37878A;
+    margin: 0;
+    text-align: center;
+    padding: 10px;
+    font-size: 48px;
+}
+
+a{
+    text-decoration: none;
+}
+
+#lista-receitas{
+    margin: 10px;
+    color: black;
+}
+
+img{
+  
+    height: 200 px; 
+    width: 350px;
+    display: block;
+    margin: 10px auto;
+    border: solid rgb(78, 76, 76) 10px;
+    border-radius: 10px;
+}
+
+.nome-receita{
+    width: 600px;
+    margin: 15px auto;
+    color: #37878A;
+    font-style: oblique;
+}
+
+.descricao{
+    width: 600px;
+    margin: 0px auto;
+}
+
+
