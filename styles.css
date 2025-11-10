@@ -69,21 +69,25 @@ img{
     margin: 15px auto;
     color: #37878A;
     font-style: oblique;
+    margin: 5px;
 }
 
 .descricao{
     width: 600px;
     margin: 0px auto;
+    margin: 5px;
 }
 
 .lista-ingredientes{
     width: 600px;
     margin: 0px auto;
+    margin: 5px;
 }
 
 .passo-a-passo{
     width: 600px;
     margin: 0px auto;
+    margin: 5px;
 }
 
 .botao-voltar{
