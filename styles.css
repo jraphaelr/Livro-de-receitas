@@ -20,6 +20,7 @@ a{
     display: flex;
     align-items:center;
     justify-content: center;
+    flex-wrap: wrap;
     color: black;
 }
 
@@ -31,6 +32,7 @@ a{
     display: flex;
     flex-direction: column;
     align-items: center;
+    
 }
 
 .lista-receitas div img{
@@ -42,7 +44,11 @@ a{
 
 .lista-receitas div a{
 
-
+color: #37878A;
+font-size: larger;
+font-weight: bold;
+font-family: Helvetica, sans-serif;
+margin-top: 10px;
 
 }
 
@@ -58,7 +64,7 @@ img{
     border-radius: 10px;
 }
 
-.nome-receita{
+.subtitulos-receitas{
     width: 600px;
     margin: 15px auto;
     color: #37878A;
@@ -70,4 +76,36 @@ img{
     margin: 0px auto;
 }
 
+.lista-ingredientes{
+    width: 600px;
+    margin: 0px auto;
+}
+
+.passo-a-passo{
+    width: 600px;
+    margin: 0px auto;
+}
+
+.botao-voltar{
+    border: none;
+    width: 50px;
+    background-color: #37878A;
+    margin-right: auto;
+    margin: 10px;
+}
+
+.cabecalho{
+    display: flex;
+    background-color: #37878A;
+    justify-content: flex-start
+}
+
+.cabecalho h1{
+    text-align: center;
+    flex: 1;
+}
+
+a{
+    background-color: transparent;
+}
 
