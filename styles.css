@@ -64,30 +64,30 @@ img{
     border-radius: 10px;
 }
 
+.body-receitas{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+}
+
 .subtitulos-receitas{
-    width: 600px;
-    margin: 15px auto;
     color: #37878A;
     font-style: oblique;
-    margin: 5px;
+    align-self: flex-start;
 }
 
 .descricao{
-    width: 600px;
-    margin: 0px auto;
-    margin: 5px;
+    align-self: flex-start;
 }
 
 .lista-ingredientes{
-    width: 600px;
-    margin: 0px auto;
-    margin: 5px;
+    align-self: flex-start;
 }
 
 .passo-a-passo{
-    width: 600px;
-    margin: 0px auto;
-    margin: 5px;
+    align-self: flex-start;
 }
 
 .botao-voltar{
