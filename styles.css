@@ -54,7 +54,7 @@ margin-top: 10px;
 
 .container-imagem {
   max-width: 400px; /* Largura máxima da imagem */
-  margin: 0 auto;   /* Centraliza se quiser */
+  margin: 10px auto;   /* Centraliza se quiser */
 }
 
 img{
